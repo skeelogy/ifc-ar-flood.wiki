@@ -8,7 +8,7 @@ If you are using Google Chrome, you will need to enable these in _chrome://flags
 * Enable screen capture support in `getUserMedia()`
 There could be other flags that needs to be enabled in your version of Google Chrome.
 
-If you are using other browers, you can [check whether `getUserMedia()` is supported](http://caniuse.com/#feat=stream).
+If you are using other browsers, you can [check whether `getUserMedia()` is supported](http://caniuse.com/#feat=stream).
 
 ### Test WebRTC's `getUserMedia()`
 
