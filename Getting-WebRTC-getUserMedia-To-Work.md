@@ -10,6 +10,8 @@ There could be other flags that needs to be enabled in your version of Google Ch
 
 If you are using other browers, you can [check whether `getUserMedia()` is supported](http://caniuse.com/#feat=stream).
 
+### Test WebRTC's `getUserMedia()`
+
 As a sanity check, you can test WebRTC on the [official WebRTC demo app webpage](https://apprtc.appspot.com/). A prompt should appear, asking you to allow access or share your webcam device. Accept the request and you should see the webcam stream in your browser.
 
 ### Example Codes
